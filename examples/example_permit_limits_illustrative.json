@@ -1,0 +1,9 @@
+{
+  "description": "ILLUSTRATIVE limits for demonstrating the compliance tool only. These numbers were chosen to exercise the software on the synthetic sample data. They are NOT the permit limits of any jurisdiction, regulator or facility. Replace them with the limits of your own permit.",
+  "parameters": {
+    "tds_mg_l": {"daily_max": 2100, "monthly_avg": 1800},
+    "cod_mg_l": {"daily_max": 250, "monthly_avg": 200},
+    "tss_mg_l": {"daily_max": 100, "monthly_avg": 60},
+    "ph": {"daily_min": 6.0, "daily_max": 9.0}
+  }
+}

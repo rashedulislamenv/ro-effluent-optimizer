@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. The related article is listed under references."
+title: "ro-effluent-optimizer: screening tools for reverse-osmosis treatment of industrial wastewater"
+type: software
+authors:
+  - family-names: Islam
+    given-names: "Md. Rashedul"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+keywords:
+  - reverse osmosis
+  - industrial wastewater
+  - effluent compliance
+  - energy optimisation
+  - machine learning
+abstract: >-
+  Python package with a steady-state single-stage reverse-osmosis model, a
+  gradient-boosting surrogate trained on operating data, a constrained
+  minimum-energy set-point optimiser and an effluent compliance checker.
+  This software is an independent open implementation of the general
+  approach of the referenced article; it is not the code or the data used
+  in that article.
+references:
+  - type: article
+    title: "Data-Driven Optimization of Reverse Osmosis Treatment Systems for Industrial Wastewater: A Machine Learning Approach to Effluent Compliance and Energy Reduction"
+    authors:
+      - family-names: Anokye
+        given-names: A.
+      - family-names: Islam
+        given-names: M. R.
+    journal: "International Journal of Scientific Interdisciplinary Research"
+    volume: 4
+    issue: 2
+    start: 68
+    end: 111
+    year: 2023

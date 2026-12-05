@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ro-effluent-optimizer"
+version = "0.1.0"
+description = "Screening tools for reverse-osmosis treatment of industrial wastewater: steady-state simulation, ML surrogate, energy optimisation and effluent compliance checking."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Md. Rashedul Islam" }]
+keywords = ["reverse osmosis", "wastewater", "effluent", "optimisation", "machine learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "joblib>=1.2",
+]
+
+[project.scripts]
+roopt = "roopt.cli:main"
+ro-effluent-optimizer = "roopt.cli:main"
+
+[tool.setuptools]
+packages = ["roopt"]
